@@ -1,4 +1,4 @@
-from gameparts.parts import Board
+from gameparts import Board 
 from gameparts.exceptions import FieldIndexError, CellOccupiedError
 
 
